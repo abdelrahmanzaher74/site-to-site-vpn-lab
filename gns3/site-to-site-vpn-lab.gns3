@@ -1,0 +1,424 @@
+{
+    "auto_close": false,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "site-to-site-vpn-lab",
+    "project_id": "8cbf33fe-6c65-4de5-b80e-7e2c18c92cd2",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": false,
+    "show_layers": false,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [
+            {
+                "drawing_id": "331a1fb7-85ec-4851-a8ae-e19c7276e572",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"125\" height=\"20\"><text font-family=\"Segoe UI\" font-size=\"11\" fill=\"#12333c\">198.51.100.0/30</text></svg>",
+                "x": -220,
+                "y": -110,
+                "z": 2
+            },
+            {
+                "drawing_id": "1e611922-55c1-42d8-8523-7c35d0680efe",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"117\" height=\"20\"><text font-family=\"Segoe UI\" font-size=\"11\" fill=\"#12333c\">203.0.113.0/30</text></svg>",
+                "x": 110,
+                "y": -110,
+                "z": 2
+            },
+            {
+                "drawing_id": "bf744e33-5a94-4fd4-9f4f-a1edfd988bb3",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"179\" height=\"20\"><text font-family=\"Segoe UI\" font-size=\"11\" fill=\"#12333c\">HQ LAN 192.168.10.0/24</text></svg>",
+                "x": -330,
+                "y": 240,
+                "z": 2
+            },
+            {
+                "drawing_id": "89585453-c6bb-4478-bb28-c04f99d4ff6b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"210\" height=\"20\"><text font-family=\"Segoe UI\" font-size=\"11\" fill=\"#12333c\">Branch LAN 192.168.20.0/24</text></svg>",
+                "x": 190,
+                "y": 240,
+                "z": 2
+            },
+            {
+                "drawing_id": "5dbc514c-8f22-426a-8c88-2764043a0112",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"210\" height=\"20\"><text font-family=\"Segoe UI\" font-size=\"11\" fill=\"#12333c\">IPsec tunnel 172.16.0.0/30</text></svg>",
+                "x": -120,
+                "y": 80,
+                "z": 2
+            }
+        ],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "a48328cb-f94e-4ea0-adfd-c8f5a87dccc1",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "text": "f0/0"
+                        },
+                        "node_id": "a9ade38f-4d73-4e39-b697-399585efea00",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "text": "f0/0"
+                        },
+                        "node_id": "fb0f5535-68ad-4e45-92f6-a7b6709d9e20",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "3b3c82fa-9809-49fc-a9fa-d4524fe7c55c",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "text": "f0/1"
+                        },
+                        "node_id": "fb0f5535-68ad-4e45-92f6-a7b6709d9e20",
+                        "port_number": 1
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "text": "f0/0"
+                        },
+                        "node_id": "464e8a13-c45a-4ffb-8542-9e6f6d2aea15",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "bd5ee1c4-5bfa-4784-8834-35af8ca7545d",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "text": "e0"
+                        },
+                        "node_id": "1c1aaee6-4705-4004-9318-8e8e9766db4e",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "text": "f1/0"
+                        },
+                        "node_id": "a9ade38f-4d73-4e39-b697-399585efea00",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "21fff462-eb99-45d8-943d-fa523e5cba41",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "text": "e0"
+                        },
+                        "node_id": "011e8873-a470-4997-8fc9-06587e904eea",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "text": "f1/0"
+                        },
+                        "node_id": "464e8a13-c45a-4ffb-8542-9e6f6d2aea15",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "local",
+                "console": 5600,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "HQ",
+                    "x": null,
+                    "y": -32
+                },
+                "locked": false,
+                "name": "HQ",
+                "node_id": "a9ade38f-4d73-4e39-b697-399585efea00",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": false,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 64,
+                    "disk1": 0,
+                    "dynamips_id": 1,
+                    "exec_area": 16,
+                    "idlemax": 500,
+                    "idlepc": "0x60186e04",
+                    "idlesleep": 30,
+                    "image": "c7200-adventerprisek9-mz.153-3.XB12.image",
+                    "image_md5sum": "3d234a3793331c972776354531f87221",
+                    "mac_addr": "ca01.2b80.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 256,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-FE",
+                    "slot1": "PA-FE-TX",
+                    "slot2": null,
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": null,
+                "width": 66,
+                "x": -260,
+                "y": 0,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5601,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 45,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "BRANCH",
+                    "x": null,
+                    "y": -32
+                },
+                "locked": false,
+                "name": "BRANCH",
+                "node_id": "464e8a13-c45a-4ffb-8542-9e6f6d2aea15",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": false,
+                    "aux": null,
+                    "clock_divisor": 4,
+                    "disk0": 64,
+                    "disk1": 0,
+                    "dynamips_id": 2,
+                    "exec_area": 16,
+                    "idlemax": 500,
+                    "idlepc": "0x60186e04",
+                    "idlesleep": 30,
+                    "image": "c7200-adventerprisek9-mz.153-3.XB12.image",
+                    "image_md5sum": "3d234a3793331c972776354531f87221",
+                    "mac_addr": "ca02.2350.0000",
+                    "midplane": "vxr",
+                    "mmap": true,
+                    "npe": "npe-400",
+                    "nvram": 512,
+                    "platform": "c7200",
+                    "power_supplies": [
+                        1,
+                        1
+                    ],
+                    "ram": 256,
+                    "sensors": [
+                        22,
+                        22,
+                        22,
+                        22
+                    ],
+                    "slot0": "C7200-IO-FE",
+                    "slot1": "PA-FE-TX",
+                    "slot2": null,
+                    "slot3": null,
+                    "slot4": null,
+                    "slot5": null,
+                    "slot6": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": ""
+                },
+                "symbol": ":/symbols/router.svg",
+                "template_id": null,
+                "width": 66,
+                "x": 260,
+                "y": 0,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5602,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 71,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "INTERNET",
+                    "x": null,
+                    "y": -46
+                },
+                "locked": false,
+                "name": "INTERNET",
+                "node_id": "fb0f5535-68ad-4e45-92f6-a7b6709d9e20",
+                "node_type": "dynamips",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "auto_delete_disks": false,
+                    "aux": null,
+                    "clock_divisor": 8,
+                    "disk0": 16,
+                    "disk1": 0,
+                    "dynamips_id": 3,
+                    "exec_area": 16,
+                    "idlemax": 500,
+                    "idlepc": "0x60c086a8",
+                    "idlesleep": 30,
+                    "image": "c3725-adventerprisek9-mz.124-15.T14.image",
+                    "image_md5sum": "64f8c427ed48fd21bd02cf1ff254c4eb",
+                    "iomem": 5,
+                    "mac_addr": "c203.08d4.0000",
+                    "mmap": true,
+                    "nvram": 256,
+                    "platform": "c3725",
+                    "ram": 128,
+                    "slot0": "GT96100-FE",
+                    "slot1": null,
+                    "slot2": null,
+                    "sparsemem": true,
+                    "system_id": "FTX0945W0MY",
+                    "usage": "",
+                    "wic0": null,
+                    "wic1": null,
+                    "wic2": null
+                },
+                "symbol": ":/symbols/cloud.svg",
+                "template_id": null,
+                "width": 159,
+                "x": 0,
+                "y": -60,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5603,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "PC-HQ",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "PC-HQ",
+                "node_id": "1c1aaee6-4705-4004-9318-8e8e9766db4e",
+                "node_type": "vpcs",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {},
+                "symbol": ":/symbols/vpcs_guest.svg",
+                "template_id": null,
+                "width": 65,
+                "x": -260,
+                "y": 170,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5605,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": null,
+                    "text": "PC-BRANCH",
+                    "x": null,
+                    "y": -40
+                },
+                "locked": false,
+                "name": "PC-BRANCH",
+                "node_id": "011e8873-a470-4997-8fc9-06587e904eea",
+                "node_type": "vpcs",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {},
+                "symbol": ":/symbols/vpcs_guest.svg",
+                "template_id": null,
+                "width": 65,
+                "x": 260,
+                "y": 170,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.61",
+    "zoom": 100
+}

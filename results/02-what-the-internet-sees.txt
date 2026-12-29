@@ -1,0 +1,19 @@
+The same tunnel with encryption turned off (GRE): captures/without-ipsec.pcap
+192.168.10.10   192.168.20.10   ICMP   122  Echo (ping) request id=0x1231, seq=1/256, ttl=63
+192.168.20.10   192.168.10.10   ICMP   122  Echo (ping) reply id=0x1231, seq=1/256, ttl=63 (request in 1)
+192.168.10.10   192.168.20.10   ICMP   122  Echo (ping) request id=0x1331, seq=2/512, ttl=63
+192.168.20.10   192.168.10.10   ICMP   122  Echo (ping) reply id=0x1331, seq=2/512, ttl=63 (request in 3)
+192.168.10.10   192.168.20.10   ICMP   122  Echo (ping) request id=0x1431, seq=3/768, ttl=63
+192.168.20.10   192.168.10.10   ICMP   122  Echo (ping) reply id=0x1431, seq=3/768, ttl=63 (request in 5)
+192.168.10.10   192.168.20.10   ICMP   122  Echo (ping) request id=0x1531, seq=4/1024, ttl=63
+192.168.20.10   192.168.10.10   ICMP   122  Echo (ping) reply id=0x1531, seq=4/1024, ttl=63 (request in 7)
+
+The IPsec tunnel: captures/with-ipsec.pcap
+198.51.100.2    203.0.113.2     ESP    170  ESP (SPI=0xe3572e12)
+203.0.113.2     198.51.100.2    ESP    170  ESP (SPI=0xef654cec)
+198.51.100.2    203.0.113.2     ESP    170  ESP (SPI=0xe3572e12)
+203.0.113.2     198.51.100.2    ESP    170  ESP (SPI=0xef654cec)
+198.51.100.2    203.0.113.2     ESP    170  ESP (SPI=0xe3572e12)
+203.0.113.2     198.51.100.2    ESP    170  ESP (SPI=0xef654cec)
+198.51.100.2    203.0.113.2     ESP    170  ESP (SPI=0xe3572e12)
+203.0.113.2     198.51.100.2    ESP    170  ESP (SPI=0xef654cec)

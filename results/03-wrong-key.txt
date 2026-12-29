@@ -1,0 +1,23 @@
+HQ# show interfaces Tunnel0 | include protocol   (both keys match)
+Tunnel0 is up, line protocol is up 
+
+PC-HQ> ping 192.168.20.10 -c 3
+192.168.20.10 icmp_seq=1 timeout
+192.168.20.10 icmp_seq=2 timeout
+84 bytes from 192.168.20.10 icmp_seq=3 ttl=62 time=230.772 ms
+
+HQ# show interfaces Tunnel0 | include protocol   (BRANCH has the wrong key)
+Tunnel0 is up, line protocol is down 
+
+PC-HQ> ping 192.168.20.10 -c 3
+192.168.20.10 icmp_seq=1 timeout
+192.168.20.10 icmp_seq=2 timeout
+192.168.20.10 icmp_seq=3 timeout
+
+HQ# show interfaces Tunnel0 | include protocol   (the right key is back)
+Tunnel0 is up, line protocol is up 
+
+PC-HQ> ping 192.168.20.10 -c 3
+84 bytes from 192.168.20.10 icmp_seq=1 ttl=62 time=259.883 ms
+84 bytes from 192.168.20.10 icmp_seq=2 ttl=62 time=261.129 ms
+84 bytes from 192.168.20.10 icmp_seq=3 ttl=62 time=319.121 ms

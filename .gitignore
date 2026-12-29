@@ -1,0 +1,7 @@
+# GNS3 creates these while the lab runs
+gns3/project-files/dynamips/*/*
+!gns3/project-files/dynamips/*/configs/
+gns3/project-files/vpcs/*/*.log
+gns3/project-files/captures/
+gns3/project-files/tmp/
+*.backup
