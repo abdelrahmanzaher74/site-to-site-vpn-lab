@@ -70,7 +70,7 @@ You need GNS3 and your own Cisco IOS images. Images belong to Cisco, so none is 
 
 1. Clone the repository to a short path, such as `C:\labs`. Dynamips on Windows does not start from a very long path.
 2. Put your images in the GNS3 images folder, under `IOS`. HQ and BRANCH use `c7200-adventerprisek9-mz.153-3.XB12.image`, and INTERNET uses `c3725-adventerprisek9-mz.124-15.T14.image`. If yours have other names, change them in the `.gns3` file, which is plain text.
-3. Open `gns3/site-to-site-vpn-lab.gns3`, start the three routers and wait about a minute. Then start the PCs and open their consoles right away. In GNS3 2.2.61 on Windows, a PC that is not opened in its first minute stops answering. If that happens, stop it and start it again.
+3. Open `gns3/site-to-site-vpn-lab.gns3`, start the three routers and wait about a minute, then start the PCs. If a PC's console stays empty, the computer was too busy when that PC started. Stop the PC, wait a few seconds and start it again.
 4. On PC-HQ, run `ping 192.168.20.10`. The first pings can fail while the tunnel starts.
 5. On HQ, run `show crypto isakmp sa` and `show crypto ipsec sa`.
 6. To capture the traffic yourself, right-click the link between HQ and INTERNET and choose "Start capture".
